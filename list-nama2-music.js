@@ -11,7 +11,7 @@ export const daftarLagu = [
   "Everything U Are - Hindia"
 ];
 
-for (let i = 0; i < daftarLagu.length; i++){
-  console.log(`Judul Music: ${daftarLagu[i]}`)
-}
+// for (let i = 0; i < daftarLagu.length; i++){
+//   console.log(`Judul Music: ${daftarLagu[i]}`)
+// }
 
