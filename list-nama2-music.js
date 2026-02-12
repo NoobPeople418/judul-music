@@ -1,4 +1,4 @@
-const daftarLagu = [
+export const daftarLagu = [
   "Terlukis Indah - Rizky Febian feat Ziva Magnolya",
   "Tentang Dirimu - Raisa",
   "Bagaimana Kalau Aku Tidak Baik-Baik Saja - Judika",
@@ -10,3 +10,8 @@ const daftarLagu = [
   "Bergema Sampai Selamanya - Nadhif Basalamah",
   "Everything U Are - Hindia"
 ];
+
+for (let i = 0; i < daftarLagu.length; i++){
+  console.log(`Judul Music: ${daftarLagu[i]}`)
+}
+
