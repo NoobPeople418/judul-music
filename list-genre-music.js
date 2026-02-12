@@ -16,7 +16,7 @@ export const genreMusic = [
   "Folk"
 ]
 
-for (let i = 0; i > genreMusic.length; i++){
+for (let i = 0; i < genreMusic.length; i++){
   console.log(`Genre MUsic: ${genreMusic[i]}`)
 }
 
