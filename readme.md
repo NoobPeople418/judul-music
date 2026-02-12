@@ -1,0 +1,9 @@
+
+# LIST JUDUL MUSIC
+
+**Nama: [SYAFIQ NUHAA NM]**
+
+## TECH STACK
+
+- BUN
+- JAVASCRIPT
